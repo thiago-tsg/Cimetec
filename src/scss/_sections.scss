@@ -1,0 +1,225 @@
+// Hero, Banner
+.section__hero {
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.0)), url('../images/bg__principal.png');
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .container {
+    margin-top: 4rem;
+    min-height: calc(100vh - 4rem);
+    color: white;
+    padding: 4rem 1rem;
+    flex-direction: column;
+    justify-content: center;
+    h1 {
+      font-family: $header-font;
+      font-size: 4rem;
+      color: white;
+      max-width: 75%;
+    }
+    p {
+      max-width: 58%;
+      color: #ffffff;
+    }
+    a {
+      width: 25%;
+    }
+  }
+}
+
+// Qualidade
+.section__qualidade{
+  padding: $section-padding;
+  .container{
+    .ttl{
+      width: 75%;
+      .copy{
+        margin: 0;
+      }
+    }
+    .item__qualidade{
+      background-color: #f0f0f0;
+      padding:1.5rem;
+      box-shadow: 6px 8px 10.1px 10px #0000001A;
+      border-radius: 1rem;
+      transition: all .5s;
+      h2{
+        margin-top: 1rem;
+      }
+      &:hover{
+        background-color: rgba(129, 220, 93, 0.3);
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+// Equipamentos
+.section__equipamento{
+  padding: $section-padding;
+  background: url("../images/bg--vector.png"), linear-gradient(180deg, rgba(255, 255, 255, 0) 85.48%, rgba(97, 161, 69, 0.2) 100%), white;
+  .container{
+    .equipamento--info{
+      border-bottom: 1px solid #A6A6A6;
+      padding: 4rem 0;
+      .col{
+        a{
+          margin-top: 4rem;
+        }
+      }
+    }
+    .equipamento--info:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+}
+
+// Duvidas
+.section__duvidas{
+  background-color: #ffffff;
+  padding: $section-padding;
+  .container{
+    border-bottom: 1px solid #A6A6A6;
+    background-image: url("../images/duvidas.png");
+    background-position: right bottom;
+    background-repeat: no-repeat;
+    background-size: 40% auto;
+    height: 60vh;
+      .faq{
+        border: 1px solid #A6A6A6;
+        padding: 1rem 2rem;
+        border-radius: 1rem;
+        margin-bottom: 1.5rem;
+        width: 35rem;
+    }
+  }
+}
+
+//Suporte
+.section__suporte{
+  background-color: #ffffff;
+  padding: $section-padding;
+  .container{
+    border-bottom: 1px solid #A6A6A6;
+    background-image: url("../images/suporte.png");
+    background-position: left;
+    background-repeat: no-repeat;
+    justify-content: flex-end;
+    background-size: 40% auto;
+    height: 47vh;
+    .col{
+      .ttl{
+        margin: 0;
+        width: 40rem;
+      }
+      hr{
+        width: 14rem;
+        height: 4px;
+        border: none;
+        background-color: #464646;
+      }
+      p{
+        border: none;
+        background-color: #EFEFEF;
+        background-image: url("../images/correto.png");
+        background-repeat: no-repeat;
+        background-position: left;
+        border: 1px solid #A6A6A6;
+        padding: 1rem 4rem;
+        border-radius: 1rem;
+        margin-bottom: 1.5rem;
+      }
+    }
+  }
+}
+
+//Formulario
+.section__formulario{
+  padding: $section-padding;
+  background-image: url("../images/bg--forms.png"),linear-gradient(359.84deg, #61A145 0.14%, #1C4709 99.86%);
+  background-repeat: no-repeat, repeat-x;
+  background-size: auto, 100%;
+  background-position: right, center;
+  .container{
+    .ttl{
+      color: white;
+    }
+    a{
+      background-color: transparent;
+      border: 1px solid #D9D9D9;
+      width: 100%;
+      align-items: start;
+      justify-content: start;
+      border-radius: .5rem;
+      padding: 1.5rem 5rem;
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .form__container{
+      background-color: #ffffff;
+      border-radius: .5rem;
+      .form__container{
+        display: block;
+        padding: 1rem 2rem;
+        .form__line{
+          padding: 1rem 0;
+          label{
+            display: none;
+          }
+          input{
+            background-color: transparent;
+            border: 1px solid #61A145;
+            &::placeholder{
+              color: #61A145;
+            }
+          }
+        }
+        .botao{
+          background-color: #61A145;
+          width: 100%;
+          border-radius: .5rem;
+        }
+      }
+    }
+  }
+}
+
+/* Textos (privacidade e termos de uso) */
+.section__texts {
+  padding: 8rem 0 1rem;
+  .container{
+    h2{
+      margin-bottom: 0rem;
+    }
+    p{
+      padding-bottom: 2rem;
+    }
+  }
+}
+
+/* Obrigado (página de agradecimento) */
+.section__obrigado {
+  .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .col{
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      padding: 4rem 0;
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+      .ttl{
+        text-align: center;
+        span{
+          margin-bottom: 1rem;
+        }
+      }
+    }
+  }
+}

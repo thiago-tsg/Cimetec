@@ -1,0 +1,109 @@
+@media screen and (max-width: 768px) {
+    body{
+        --ttl-font-size: 2rem;
+    }
+
+    header.tpl__header{
+        .container{
+            justify-content: center;
+        }
+        a{
+            display: none;
+        }
+    }
+
+    .tpl__footer{
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    // Hero, Banner
+    .section__hero{
+        .container{
+            h1{
+                max-width: 100%;
+                font-size: 2rem;
+            }
+            a{
+                width: 100%;
+            }
+        }
+    }
+
+    // Qualidade
+    .section__qualidade{
+        .container{
+            .ttl{
+                width: 100%;
+            }
+            .col{
+                grid-template-columns: 1fr;
+                .item__qualidade{
+                    h2{
+                        font-size: 2rem;
+                    }
+                }
+            }
+        }
+    }
+
+    // Equipamentos
+    .section__equipamento{
+        .container{
+            .equipamento--info{
+                flex-wrap: wrap;
+            }
+            .order{
+                .col{
+                    order: 2;
+                }
+            }
+        }
+    }
+
+    // Duvidas
+    .section__duvidas{
+        .container{
+            background-image: none;
+            height: auto;
+            .faq{
+                width: auto;
+            }
+        }
+    }
+
+    //Suporte
+    .section__suporte{
+        .container{
+            background-image: none;
+            display: block;
+            .col{
+                .ttl{
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    //Obrigado
+    .section__obrigado{
+        .container{
+            a{
+                width: 80%;
+            }
+        }
+    }
+
+    .ttl{
+        text-align: center !important;
+    }
+
+    p.copy {
+        width: 100%;
+        max-width: 100% !important;
+        text-align: center !important;
+    }
+}
+
